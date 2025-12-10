@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bài tập JS Hàm</title>
+    <script src="math.js" defer></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-gray-100 p-6">
+    <div class="max-w-2xl mx-auto bg-white p-6 rounded-lg shadow-lg">
+      <h1 class="text-2xl font-bold mb-4">Chọn bài tập</h1>
+      <select
+        id="baiTap"
+        class="w-full p-3 border-2 border-gray-300 rounded-lg mb-4"
+      >
+        <option value="">-- Chọn bài --</option>
+        <option value="bai1">Bài 1: Quản lý tuyển sinh</option>
+        <option value="bai2">Bài 2: Tính tiền điện</option>
+        <option value="bai3">Bài 3: Tính thuế thu nhập cá nhân</option>
+        <option value="bai4">Bài 4: Tính tiền cáp</option>
+      </select>
+
+      <div id="formContainer" class="hidden">
+        <h2 id="tieuDeBai" class="text-xl font-semibold mb-4"></h2>
+        <div id="noiDungForm" class="mb-4"></div>
+        <button
+          onclick="tinhToan()"
+          class="bg-indigo-500 text-white px-4 py-2 rounded hover:bg-indigo-600"
+        >
+          Tính toán
+        </button>
+      </div>
+
+      <div
+        id="ketQua"
+        class="hidden mt-6 p-4 bg-green-50 border border-green-200 rounded"
+      >
+        <h3 class="text-lg font-semibold mb-2">Kết quả:</h3>
+        <div id="noiDungKetQua"></div>
+      </div>
+    </div>
+    <script src="./js/math2.js"></script>
+  </body>
+</html>
